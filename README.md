@@ -1,7 +1,5 @@
 # OnlinePizzaDelivery
 
-## See Demo of website: http://onlinepizzadelivery.infinityfreeapp.com/OnlinePizzaDelivery/
-
 ## Project SetUp
 
 👉 Download the zip file
